@@ -34,6 +34,7 @@ materials:
 |`enchantment-default-value:`|Each enchantment will default to this value, unless a specific value has been assigned to it
 |`enchantment-level-scale:`|For every level of enchantment, this value will be added to it
 
+The full configuration file can be seen [here](https://github.com/stumper66/ArmorPlaceholders/blob/main/src/main/resources/config.yml)
 **Commands**
 
 |Command|Description
@@ -41,3 +42,18 @@ materials:
 |`Calculate`|Calculates the score of your items and shows verbose information on how it calculates the result. Can run against other players
 |`Info`|Shows information about ArmorPlaceholders
 |`Reload`|Reloads the configuration
+
+Example of running calculate command:
+```
+> aph calculate PenalBuffalo
+[00:12:38 INFO]: helmet: NETHERITE_HELMET, score: 7.0
+chestplate: NETHERITE_CHESTPLATE, score: 7.0
+leggings: NETHERITE_LEGGINGS, score: 7.0
+boots: NETHERITE_BOOTS, score: 7.0
+minecraft:fire_aspect, value: 20.0, lvl: 1, lvl-scl: 1.0
+minecraft:knockback, value: 0.5, lvl: 1, lvl-scl: 1.0
+minecraft:looting, value: 0.5, lvl: 3, lvl-scl: 1.0
+minecraft:mending, value: 30.0, lvl: 1, lvl-scl: 1.0
+main item: NETHERITE_SWORD, score: 63.0
+items checked: 5, result: 91.0
+```
