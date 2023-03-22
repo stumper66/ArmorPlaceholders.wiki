@@ -1,13 +1,17 @@
 Welcome to the ArmorPlaceholders wiki!
 
-What is ArmorPlaceholders? It uses PlaceholderAPI (PAPI) to return a number based on the items a player is holding and equipped with.
-
+What is ArmorPlaceholders? It uses PlaceholderAPI (PAPI) to return a number based on the items a player is holding and equipped with.<br>
 To use ArmorPlaceholders you must have [**PlaceholderAPI**](https://www.spigotmc.org/resources/placeholderapi.6245) installed
+
+**Available Placeholders**
+
+`%armorplaceholders_calculate%` - This is how you return the score from PlaceHolderAPI.
+
+**Example config**
 
 In the config, you have default values for materials and enchantments.
 It is optional to assign specific points to specific materials.
 
-**Example config**
 ```yml
 item-default-value: 1.0
 final-scale: 1.0
