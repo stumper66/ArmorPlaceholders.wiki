@@ -39,6 +39,7 @@ materials:
 |`enchantment-level-scale:`|For every level of enchantment, this value will be added to it
 
 The full configuration file can be seen [here](https://github.com/stumper66/ArmorPlaceholders/blob/main/src/main/resources/config.yml)
+
 **Commands**
 
 |Command|Description
