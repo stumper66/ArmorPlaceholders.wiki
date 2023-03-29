@@ -39,26 +39,30 @@ enchantments:
     5: 55.0
 
 materials:
-  NETHERITE_HELMET: 6
-  NETHERITE_CHESTPLATE: 6
-  NETHERITE_LEGGINGS: 6
-  NETHERITE_BOOTS: 6
+  WOODEN_SWORD: 2.0
+  STONE_SWORD: 3.0
+  IRON_SWORD: 7.0
+  GOLDEN_SWORD: 3.0
+  DIAMOND_SWORD: 12.0
+  NETHERITE_SWORD: 17.0
 ```
 
 **Config Options**
 
 |Config Line Option|Description
 |:-:|:---
-|`:`|
-|`:`|
-|`:`|
-|`:`|
-|`:`|
+|`check-main-hand:`|If true then items in the player's main hand will be counted
+|`check-offhand-hand:`|If true then items in the player's off-hand will be counted
+|`check-armor:`|If true then any armor the player has equipped will be counted
+|`only-include-defined-items:`|If true then only items defined in the materials section of the config will be counted
+|`apply-damage-scale-to-enchantments:`|When set to true and `use-item-damage-scale` is also set to true then enchantment score are also affected by the item's damage amount
 |`item-default-value:`|Every item will default to this score value, unless the material has a specific value assigned to it
+|`enchantment-default-value:`|Each enchantment will default to this value, unless a specific value has been assigned to it
+|`use-item-damage-scale:`|If true then the amount of damage to an item affects the final score
+|`enchantment-level-scale:`|For every level of enchantment, this value will be added to it
 |`final-scale:`|After all values are added up, this value will be multiplied to it for the final return value
 |`final-scope-cap:`|The maximum possible return value
-|`enchantment-default-value:`|Each enchantment will default to this value, unless a specific value has been assigned to it
-|`enchantment-level-scale:`|For every level of enchantment, this value will be added to it
+
 
 The full configuration file can be seen [here](https://github.com/stumper66/ArmorPlaceholders/blob/main/src/main/resources/config.yml)
 
@@ -73,14 +77,18 @@ The full configuration file can be seen [here](https://github.com/stumper66/Armo
 Example of running calculate command:
 ```
 > aph calculate PenalBuffalo
-[00:12:38 INFO]: helmet: NETHERITE_HELMET, score: 7.0
-chestplate: NETHERITE_CHESTPLATE, score: 7.0
-leggings: NETHERITE_LEGGINGS, score: 7.0
-boots: NETHERITE_BOOTS, score: 7.0
-minecraft:fire_aspect, value: 20.0, lvl: 1, lvl-scl: 1.0
-minecraft:knockback, value: 0.5, lvl: 1, lvl-scl: 1.0
-minecraft:looting, value: 0.5, lvl: 3, lvl-scl: 1.0
-minecraft:mending, value: 30.0, lvl: 1, lvl-scl: 1.0
-main item: NETHERITE_SWORD, score: 63.0
-items checked: 5, result: 91.0
+[21:19:13 INFO]:
+------------------------------
+[1] Helmet: Iron Helmet (+4.0)
+[2] Chestplate: Netherite Chestplate (+13.0)
+[3] Leggings: Diamond Leggings (+9.0)
+[4] Boots: Golden Boots (+1.0)
+[5] Main-Hand: Netherite Sword (+17.0)
+  - Knockback 2 (+50.0)
+  - Looting 3 (+58.0)
+  - Sharpness 1 (+11.0)
+  - Unbreaking 3 (+46.0)
+[6] Off-Hand: Shield (+5.0)
+------------------------------
+Total result: 214.0
 ```
