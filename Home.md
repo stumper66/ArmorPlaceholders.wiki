@@ -93,3 +93,9 @@ Example of running calculate command:
 ------------------------------
 Total result: 214.0
 ```
+
+**Support**
+
+Do you have questions, comments or feature requests?
+
+Join the Discord Arcane Plugins: https://www.discord.io/arcaneplugins
