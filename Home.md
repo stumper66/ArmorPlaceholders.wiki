@@ -13,13 +13,30 @@ In the config, you have default values for materials and enchantments.
 It is optional to assign specific points to specific materials.
 
 ```yml
-item-default-value: 1.0
-final-scale: 1.0
-final-score-cap: 100
+# ------------- Default Settings -------------
 
-# --------------- enchantments ---------------
+check-main-hand: true
+check-offhand-hand: true
+check-armor: true
+only-include-defined-items: true
+apply-damage-scale-to-enchantments: true
+
+item-default-value: 1.0
 enchantment-default-value: 0.5
-enchantment-level-scale: 1
+
+use-item-damage-scale: true
+enchantment-level-scale: 1.0
+
+final-scale: 1.0
+final-score-cap: 500
+
+enchantments:
+  SHARPNESS:
+    1: 11.0
+    2: 22.0
+    3: 33.0
+    4: 44.0
+    5: 55.0
 
 materials:
   NETHERITE_HELMET: 6
@@ -32,6 +49,11 @@ materials:
 
 |Config Line Option|Description
 |:-:|:---
+|`:`|
+|`:`|
+|`:`|
+|`:`|
+|`:`|
 |`item-default-value:`|Every item will default to this score value, unless the material has a specific value assigned to it
 |`final-scale:`|After all values are added up, this value will be multiplied to it for the final return value
 |`final-scope-cap:`|The maximum possible return value
