@@ -6,6 +6,7 @@ To use ArmorPlaceholders you must have [**PlaceholderAPI**](https://www.spigotmc
 **Available Placeholders**
 
 `%armorplaceholders_calculate%` - This is how you return the score from PlaceHolderAPI.
+`%armorplaceholders_calcu%` - Alternate shorter placeholder
 
 **Example config**
 
